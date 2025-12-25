@@ -1,0 +1,30 @@
+function modifyString(s: string): string {
+    // const rs = s;
+    // let regex = new RegExp(`/[${rs.replace("?", "")}]/`);
+    // for (let char = 97; char< 127; char ++) {
+    //     const dupChar = String.fromCharCode(char);
+    //     if(!regex.test(dupChar)) {
+    //         s.replace(/[?]/, dupChar);
+    //         regex = new RegExp(`/[${rs.replace("?", "")}]/`)
+    //     }
+    // }
+    // return s;
+    let dup = s.match(/[?]+/g);
+    let unique = dup.reduce((prev, curr) => {
+        if(curr > prev) return curr;
+    }, 0).fill(undefined)
+
+    const ALPHABET = "abcdefghijklmnopqrstuvwxyz"
+    const check = ALPHABET.replace(new RegEx(`/[${s.replace(/[?]/g, "")}]/g`), "");
+    let rs = s;
+    while(true) {
+        const check = rs.match(/[?]+/i)
+        if(!check?.[0]) {
+            break;
+        }
+        rs.replace(check[0].)
+    }
+
+
+    return s;
+};
